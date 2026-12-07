@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kimi 蔡宜君｜遊戲視覺與角色 IP 作品集</title>
+  <meta name="description" content="蔡宜君 Kimi 的作品集：原創角色、授權 IP 延伸、遊戲活動網站、Banner 與介面素材。">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">Kimi 蔡宜君</a>
+      <nav aria-label="主要導覽">
+        <ul class="nav-list">
+          <li><a href="#featured">精選作品</a></li>
+          <li><a href="#works" data-filter="original">角色 IP</a></li>
+          <li><a href="#works" data-filter="game-web-ui">遊戲視覺</a></li>
+          <li><a href="#about">關於</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">GAME VISUAL / CHARACTER IP</p>
+          <h1 id="hero-title"><span>讓角色有個性，</span><span>讓遊戲視覺形成完整體驗。</span></h1>
+          <p class="lead">我是蔡宜君 Kimi，專注角色設計、插畫與遊戲宣傳視覺。從原創角色發想、手繪插畫，到主視覺、Banner 與介面素材的應用設計，都能獨立完成，並整理成一致的視覺表現。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#featured">查看精選作品</a>
+            <a class="btn btn-ghost" href="#works" data-filter="original">探索角色 IP</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <button class="hero-main" type="button" data-open="smart-elephant" aria-label="查看案例：聰明象">
+            <img src="assets/projects/smart-elephant/hero-crop.jpg" width="978" height="560" alt="聰明象駕駛藍色賽車的活動主視覺" fetchpriority="high">
+            <span class="hero-tag">聰明象｜原創角色</span>
+          </button>
+          <button class="hero-card" type="button" data-open="little-squirrel" aria-label="查看案例：松鼠小暴">
+            <img src="assets/projects/little-squirrel/cover.jpg" width="300" height="295" alt="松鼠小暴角色主圖">
+            <span>松鼠小暴</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="featured" aria-labelledby="featured-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">FEATURED CASES</p>
+          <h2 id="featured-title">三個重點案例</h2>
+          <p class="section-lead">原創角色、授權 IP 延伸、品牌吉祥物，三種不同的角色工作方式。</p>
+        </header>
+        <div class="featured-list" id="featured-list"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="works" aria-labelledby="works-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">SELECTED WORKS</p>
+          <h2 id="works-title">精選作品</h2>
+        </header>
+        <div class="filters" role="group" aria-label="篩選作品" id="filters"></div>
+        <p class="filter-status" id="filter-status" aria-live="polite"></p>
+        <ul class="work-grid" id="work-grid"></ul>
+        <aside class="ig-banner" aria-labelledby="ig-title">
+          <div>
+            <p class="eyebrow">INSTAGRAM</p>
+            <h3 id="ig-title">品牌 IP 使用與插畫設計</h3>
+            <p>更多插畫、角色與品牌應用設計，皆為本人獨立發想與手繪創作，持續更新在 Instagram。</p>
+          </div>
+          <a class="btn btn-primary" href="https://www.instagram.com/corncolored/" target="_blank" rel="noopener">@corncolored<span class="visually-hidden">（Instagram，另開新視窗）</span></a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="ui-details" aria-labelledby="ui-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">INTERFACE DETAILS</p>
+          <h2 id="ui-title">從主視覺延伸到介面細節。</h2>
+          <p class="section-lead">介面元件與狀態設計：以下皆為作品中的實際切圖與畫面。</p>
+        </header>
+
+        <div class="ui-block">
+          <h3>按鈕的三種狀態</h3>
+          <p>預設、滑鼠移入、目前選取。把滑鼠移到下方按鈕上，或點選切換目前頁面。<small>（作品展示，不會送出任何報名或下載。）</small></p>
+          <div id="button-demos" class="button-demos"></div>
+        </div>
+
+        <div class="ui-block">
+          <h3>排行榜與個人積分的資訊層次</h3>
+          <p>同一個公告框外殼，切換分頁後承載不同密度的資訊：長表格用細格線與淺色列維持可讀；個人積分把總覽放在深色列，各洲分數搭配區域圖示。</p>
+          <div class="ui-pair">
+            <button class="ui-shot" type="button" data-zoom="assets/projects/xingxingfox/ui-ranking.jpg" data-caption="星星狐公告框：總積分排行榜">
+              <img src="assets/projects/xingxingfox/ui-ranking.jpg" width="800" height="600" alt="總積分排行榜公告框" loading="lazy">
+            </button>
+            <button class="ui-shot" type="button" data-zoom="assets/projects/xingxingfox/ui-score.jpg" data-caption="星星狐公告框：我的排行積分">
+              <img src="assets/projects/xingxingfox/ui-score.jpg" width="800" height="600" alt="我的排行積分公告框" loading="lazy">
+            </button>
+          </div>
+        </div>
+
+        <div class="ui-block">
+          <h3>同一主題的多尺寸延伸</h3>
+          <p>橫幅、直式雜誌稿與網站首頁，共用標題字、角色與報名按鈕，依版面比例重新安排閱讀順序。</p>
+          <div class="ui-sizes">
+            <button class="ui-shot size-wide" type="button" data-zoom="assets/projects/xingxingfox/banner-1000x570.jpg" data-caption="橫幅 1000×570">
+              <img src="assets/projects/xingxingfox/banner-1000x570.jpg" width="1000" height="570" alt="星星狐橫幅廣告" loading="lazy"><span>橫幅 1000×570</span>
+            </button>
+            <button class="ui-shot size-tall" type="button" data-zoom="assets/projects/xingxingfox/magazine.jpg" data-caption="雜誌稿 10×15cm">
+              <img src="assets/projects/xingxingfox/magazine.jpg" width="1252" height="1843" alt="星星狐直式雜誌稿" loading="lazy"><span>雜誌稿 10×15cm</span>
+            </button>
+            <button class="ui-shot size-web" type="button" data-zoom="assets/projects/xingxingfox/home.jpg" data-caption="活動網站首頁">
+              <img src="assets/projects/xingxingfox/home.jpg" width="975" height="1264" alt="星星狐活動網站首頁" loading="lazy"><span>網站首頁</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div>
+          <p class="eyebrow">ABOUT</p>
+          <h2 id="about-title">關於</h2>
+          <p class="about-text">具跨產業品牌與多媒體設計經驗，擅長將角色、插畫與商業訊息整合到網站及宣傳素材。從角色發想、手繪插畫到視覺與應用設計，能獨立完成整個流程，也能與企劃、美術及工程團隊溝通交付需求。</p>
+          <div class="about-links">
+            <a class="btn btn-primary" href="https://www.instagram.com/corncolored/" target="_blank" rel="noopener">品牌 IP 使用與插畫設計（Instagram）<span class="visually-hidden">（另開新視窗）</span></a>
+            <a class="btn btn-ghost" href="https://kimicolor.wixsite.com/kinderzaka" target="_blank" rel="noopener">其他品牌作品<span class="visually-hidden">（另開新視窗）</span></a>
+          </div>
+        </div>
+        <ul class="skills">
+          <li><strong>角色發想與手繪插畫</strong><span>原創角色設定、表情動作、情境與敘事插畫</span></li>
+          <li><strong>遊戲網站與主視覺</strong><span>活動首頁、內頁版型、標題字與插圖</span></li>
+          <li><strong>Banner 與宣傳延伸</strong><span>橫式、直式、小尺寸與印刷稿的版面重組</span></li>
+          <li><strong>介面素材與交付溝通</strong><span>按鈕狀態、公告框、分頁標頭切圖</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 蔡宜君 Kimi。本站為個人作品展示。作品中出現的客戶品牌與授權角色，權利屬於各權利人。
+        ｜<a href="https://www.instagram.com/corncolored/" target="_blank" rel="noopener">Instagram @corncolored</a></p>
+    </div>
+  </footer>
+
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="pd-title">
+    <div class="pd-bar">
+      <span class="pd-bar-title" id="pd-bar-title"></span>
+      <button class="icon-btn" type="button" id="pd-close" aria-label="關閉案例">✕</button>
+    </div>
+    <article class="pd-body" id="pd-body"></article>
+  </dialog>
+
+  <dialog class="lightbox" id="lightbox" aria-label="完整圖片">
+    <div class="lb-bar">
+      <span id="lb-caption"></span>
+      <button class="icon-btn" type="button" id="lb-close" aria-label="關閉完整圖片">✕</button>
+    </div>
+    <div class="lb-stage" id="lb-stage"><img id="lb-img" alt=""></div>
+  </dialog>
+</body>
+</html>
