@@ -327,7 +327,7 @@ projects.push(
       { src: P + 'city-mouse/cover.jpg', w: 833, h: 1118, alt: '城市老鼠與鄉下老鼠繪本封面', caption: '繪本封面。' },
       { src: P + 'city-mouse/type.jpg', w: 770, h: 700, alt: 'City Mouse 與 Country Mouse 標題字設計', caption: '標題字設計：把老鼠的耳朵、鬍鬚、尾巴藏進字母。', light: true },
     ],
-    credit: '封面插畫、角色與標題字為本人獨立創作。封面文字保留原始出版署名。',
+    credit: '封面插畫、角色與標題字為本人獨立創作。',
   },
 );
 
